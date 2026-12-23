@@ -1141,7 +1141,7 @@ function habitWheelSection(goals){
 
   scores.forEach((item, i) => {
     const a0 = i * step + 1.2, a1 = (i + 1) * step - 1.2;
-    const clampedScore = Math.max(14, Math.min(100, item.score));
+    const clampedScore = Math.max(0, Math.min(100, Number(item.score) || 0));
     const rFill = rMin + (rMax - rMin) * (clampedScore / 100);
     const large = (a1 - a0) > 180 ? 1 : 0;
     const isFocus = focusItem && item.g.id === focusItem.g.id;
