@@ -372,6 +372,70 @@ nav button.on .ni{background:var(--pink-metal);color:#FFFFFF;border-color:var(--
 .tabs button::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.34) 0%,rgba(255,255,255,.08) 45%,rgba(255,255,255,0) 70%)}
 .tabs button.on{box-shadow:inset 0 1px 0 rgba(255,255,255,.68),0 0 14px rgba(178,65,119,.68)}
 nav{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 -6px 24px rgba(24,3,16,.32)}
+
+/* CA Final 2027 tracker — extends the planner's existing design tokens */
+.ca-wrap{display:grid;gap:14px;margin-top:14px}
+.ca-intro{color:var(--ink-muted);font-size:13px}
+.ca-overview{display:grid;grid-template-columns:minmax(150px,.85fr) 1.6fr;gap:14px;align-items:center}
+.ca-mainring{width:154px;height:154px;border-radius:50%;margin:4px auto;background:conic-gradient(var(--gold-rich) calc(var(--p)*1%),rgba(200,123,159,.22) 0);display:grid;place-items:center;position:relative}
+.ca-mainring:before{content:"";position:absolute;inset:12px;border-radius:50%;background:var(--ivory);box-shadow:inset 0 1px 8px var(--shade)}
+.ca-ringinner{position:relative;text-align:center;z-index:1}
+.ca-ringinner strong{display:block;font-size:27px;color:var(--rose-rich);line-height:1.1}
+.ca-statgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.ca-stat{padding:10px 11px;border:1px solid rgba(150,106,35,.25);border-radius:14px;background:rgba(247,237,224,.48)}
+.ca-stat b{display:block;font-size:19px;color:var(--rose-rich)}
+.ca-stat span{font-size:11px;color:var(--ink-muted)}
+.ca-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.ca-section-title h2{font-size:17px;color:var(--rose-rich)}
+/* CA tracker heading contrast: retain the existing type treatment, brighten headings */
+.ca-wrap .ca-section-title h2,.ca-wrap .ca-paper-head b,.ca-wrap .ca-module b{color:#FFFFFF;text-shadow:0 1px 3px rgba(44,8,26,.48)}
+/* Chapter names use the planner's soft pink accent for clear visual distinction */
+.ca-wrap .ca-chapter-name{color:#4d0227;font-weight:700}
+.ca-rings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ca-subject{border:1px solid rgba(150,106,35,.25);border-radius:14px;padding:11px 8px;text-align:center;background:rgba(247,237,224,.38);min-width:0}
+.ca-ring{width:62px;height:62px;margin:0 auto 7px;border-radius:50%;background:conic-gradient(var(--pink-glow) calc(var(--p)*1%),rgba(200,123,159,.2) 0);display:grid;place-items:center;position:relative}
+.ca-ring:before{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--ivory)}
+.ca-ring span{position:relative;font-size:13px;font-weight:900;color:var(--rose-rich)}
+.ca-subject b{display:block;font-size:12px;line-height:1.25}
+.ca-subject small{font-size:10px;color:var(--ink-muted)}
+.ca-bars{display:grid;gap:11px}
+.ca-barline{display:grid;grid-template-columns:90px 1fr 38px;gap:8px;align-items:center;font-size:12px}
+.ca-track{height:9px;border-radius:20px;background:rgba(200,123,159,.2);overflow:hidden}
+.ca-track i{display:block;height:100%;border-radius:20px;background:var(--pink-metal)}
+.ca-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--ink-muted);margin-top:10px}
+.ca-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px;background:var(--gold-rich)}
+.ca-dot.mid{background:var(--pink-glow)}.ca-dot.low{background:rgba(200,123,159,.55)}
+.ca-paper{border:1px solid rgba(150,106,35,.25);border-radius:15px;padding:12px;background:rgba(247,237,224,.28)}
+.ca-paper summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px}
+.ca-paper summary::-webkit-details-marker{display:none}
+.ca-paper summary:after{content:"⌄";margin-left:auto;color:var(--rose-rich);font-size:18px}
+.ca-paper[open] summary:after{content:"⌃"}
+.ca-paper-head{flex:1;min-width:0}
+.ca-paper-head b{display:block;font-size:14px;color:var(--rose-rich)}
+.ca-paper-head small{color:var(--ink-muted);font-size:11px}
+.ca-mini{width:40px;height:40px;border-radius:50%;background:conic-gradient(var(--gold-rich) calc(var(--p)*1%),rgba(200,123,159,.2) 0);display:grid;place-items:center;flex:none}
+.ca-mini span{width:30px;height:30px;border-radius:50%;background:var(--ivory);display:grid;place-items:center;font-size:10px;font-weight:900}
+.ca-chapters{display:grid;gap:7px;margin-top:12px}
+.ca-chapter{display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:11px;background:rgba(247,237,224,.55);border:1px solid rgba(150,106,35,.14)}
+.ca-chapter-name{flex:1;font-size:12px;line-height:1.35;color:var(--rose-rich)}
+.ca-status{font-size:10px;padding:5px 8px;border-radius:20px;border:1px solid rgba(150,106,35,.38);color:var(--rose-rich);background:var(--pearl);white-space:nowrap}
+.ca-status[data-status="1"]{background:rgba(200,123,159,.2);border-color:var(--blush)}
+.ca-status[data-status="2"]{background:var(--deep-metal);color:var(--ivory);border-color:var(--gold-champagne)}
+.ca-status:focus-visible,.ca-paper summary:focus-visible{outline:2px solid var(--gold-rich);outline-offset:2px}
+.ca-select{width:100%;margin-top:7px;padding:9px 10px;border-radius:11px;border:1px solid rgba(150,106,35,.4);background:var(--ivory);color:var(--ink);font-size:12px}
+.ca-modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ca-module{padding:12px;border-radius:14px;border:1px solid rgba(150,106,35,.25);background:rgba(247,237,224,.38)}
+.ca-module b{display:block;color:var(--rose-rich);font-size:13px}
+.ca-module p{font-size:11px;color:var(--ink-muted);margin:4px 0 8px}
+.ca-activity{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid rgba(150,106,35,.2)}
+.ca-activity:last-child{border:0}
+.ca-activity .grow{min-width:0}
+.ca-stepper{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.ca-stepper button{width:29px;height:29px;border-radius:50%;border:1px solid var(--gold-champagne);background:var(--pearl);color:var(--rose-rich);font-weight:900}
+.ca-stepper strong{min-width:42px;text-align:center;font-size:13px}
+.ca-note{font-size:11px;color:var(--ink-muted);margin-top:7px}
+@media(max-width:520px){.ca-overview{grid-template-columns:1fr}.ca-statgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.ca-rings{grid-template-columns:repeat(2,minmax(0,1fr))}.ca-barline{grid-template-columns:75px 1fr 34px}.ca-modules{grid-template-columns:1fr}.ca-chapter{align-items:flex-start}.ca-status{padding:5px 6px}}
+
 </style>
 </head>
 <body>
@@ -916,6 +980,56 @@ function goalSectionCard(g, k){
     ${action?`<div class="row">${action}</div>`:''}</section>`;
 }
 
+
+/* ===================== CA Final 2027 syllabus tracker ===================== */
+const CA_KEY = 'planner2027.caFinal2027';
+const CA_SYLLABUS = {"fr": ["Financial Reporting", "FR", "Group 1", ["Introduction to Indian Accounting Standards", "Conceptual Framework for Financial Reporting under Ind AS", "Ind AS on Presentation of General Purpose Financial Statements", "Ind AS on Measurement based on Accounting Policies", "Ind AS on Assets of the Financial Statements", "Ind AS on Liabilities of the Financial Statements", "Ind AS on Items Impacting Financial Statements", "Ind AS on Disclosures in Financial Statements", "Ind AS 115 – Revenue from Contracts with Customers", "Other Indian Accounting Standards", "Accounting and Reporting of Financial Instruments", "Ind AS 103 – Business Combinations", "Consolidated and Separate Financial Statements of Group Entities", "Ind AS 101 – First-time Adoption of Ind AS", "Analysis of Financial Statements", "Professional and Ethical Duty of a Chartered Accountant", "Accounting and Technology"]], "afm": ["Advanced Financial Management", "AFM", "Group 1", ["Financial Policy and Corporate Strategy", "Risk Management", "Advanced Capital Budgeting Decisions", "Security Analysis", "Security Valuation", "Portfolio Management", "Securitization", "Mutual Funds", "Derivatives Analysis and Valuation", "Foreign Exchange Exposure and Risk Management", "International Financial Management", "Interest Rate Risk Management", "Business Valuation", "Mergers, Acquisitions and Corporate Restructuring", "Startup Finance"]], "audit": ["Advanced Auditing, Assurance and Professional Ethics", "Audit", "Group 1", ["Quality Control", "General Auditing Principles and Auditor's Responsibilities", "Audit Planning, Strategy and Execution", "Materiality, Risk Assessment and Internal Control", "Audit Evidence", "Completion and Review", "Reporting", "Specialised Areas", "Related Services", "Review of Financial Information", "Prospective Financial Information and Other Assurance Services", "Digital Auditing and Assurance", "Group Audits", "Special Features of Audit of Banks and Non-Banking Financial Companies", "Overview of Audit of Public Sector Undertakings", "Internal Audit", "Due Diligence, Investigation and Forensic Accounting", "Sustainable Development Goals (SDG) and ESG Assurance", "Professional Ethics and Liabilities of Auditors"]], "dt": ["Direct Tax Laws and International Taxation", "DT", "Group 2", [ "Basic Concepts", "Incomes Which Do Not Form Part of Total Income", "Profits and Gains of Business or Profession", "Capital Gains", "Income from Other Sources", "Income of Other Persons Included in Assessee's Total Income", "Aggregation of Income, Set-off or Carry Forward of Losses", "Deductions from Gross Total Income", "Assessment of Various Entities", "Assessment of Trusts and Institutions, Political Parties and Other Special Entities", "Tax Planning, Tax Avoidance and Tax Evasion", "Taxation of Digital Transactions", "Deduction, Collection and Recovery of Tax", "Income Tax Authorities", "Assessment Procedure", "Appeals and Revision", "Dispute Resolution", "Miscellaneous Provisions", "Provisions to Counteract Unethical Tax Practices", "Tax Audit and Ethical Compliance",  "Non-Resident Taxation", "Double Taxation Relief", "Advance Rulings", "Transfer Pricing", "Fundamentals of BEPS", "Application and Interpretation of Tax Treaties", "Overview of Model Tax Conventions", "Latest Developments in International Taxation"]], "idt": ["Indirect Tax Laws", "IDT", "Group 2", [ "Supply under GST", "Charge of GST", "Place of Supply", "Exemptions from GST", "Time of Supply", "Value of Supply", "Input Tax Credit", "Registration", "Tax Invoice, Credit and Debit Notes", "Accounts and Records; E-way Bill", "Payment of Tax", "Electronic Commerce Transactions", "Returns", "Import and Export under GST", "Refunds", "Job Work", "Assessment and Audit", "Inspection, Search, Seizure and Arrest", "Demands and Recovery", "Liability to Pay in Certain Cases", "Offences, Penalties and Ethical Aspects under GST", "Appeals and Revision", "Advance Ruling", "Miscellaneous Provisions",  "Levy of and Exemptions from Customs Duty", "Types of Duty", "Classification of Imported and Export Goods", "Valuation under the Customs Act", "Importation and Exportation of Goods", "Warehousing", "Refund", "Foreign Trade Policy"]], "ibs": ["Integrated Business Solutions", "IBS", "Group 2", ["Financial Reporting", "Advanced Financial Management", "Advanced Auditing and Assurance", "Direct Tax Laws", "International Taxation", "Indirect Tax Laws", "Strategic Management", "Corporate and Economic Laws", "Strategic Cost and Performance Management", "Multidisciplinary Case Studies and Integrated Business Decisions"]]};
+const CA_SETC = ["Risk Management", "Sustainable Development and Sustainability Reporting", "Public Finance and Government Accounting", "Insolvency and Bankruptcy Code", "International Taxation", "Arbitration and Conciliation Act", "Forensic Accounting", "Valuation", "Financial Services and Capital Markets", "Forex and Treasury Management"];
+const CA_SETD = ["Constitution of India and Art of Advocacy", "Psychology and Philosophy", "Entrepreneurship and Startup Ecosystem", "Digital Ecosystem and Controls"];
+const CA_DEFAULT = () => ({status:{}, electives:{C:'',D:''}, activities:{itt:0,gmcs:0}});
+function caLoad(){
+  try{const raw=localStorage.getItem(CA_KEY), d=raw?JSON.parse(raw):{}; return Object.assign(CA_DEFAULT(),d,{status:Object.assign({},d.status||{}),electives:Object.assign({C:'',D:''},d.electives||{}),activities:Object.assign({itt:0,gmcs:0},d.activities||{})});}
+  catch(e){return CA_DEFAULT();}
+}
+let CA = caLoad();
+function caSave(){try{localStorage.setItem(CA_KEY,JSON.stringify(CA));}catch(e){toast('CA tracker could not be saved on this device. Export a planner backup or free storage.');}}
+const caStatus = key => Math.max(0,Math.min(2,+CA.status[key]||0));
+const caCount = keys => {const vals=keys.map(caStatus);return {total:vals.length,done:vals.filter(x=>x===2).length,progress:vals.filter(x=>x===1).length,remaining:vals.filter(x=>x!==2).length,pct:vals.length?Math.round(vals.filter(x=>x===2).length/vals.length*100):0};};
+const caPaperKeys = id => CA_SYLLABUS[id][3].map((_,i)=>id+':'+i);
+const caAllPaperKeys = () => Object.keys(CA_SYLLABUS).flatMap(caPaperKeys);
+const caSetKeys = ['A','B','C','D'].map(x=>'spom:'+x);
+const caOverallKeys = () => caAllPaperKeys().concat(caSetKeys);
+function caRing(pct,cls='ca-ring'){return `<div class="${cls}" style="--p:${pct}"><span>${pct}%</span></div>`;}
+function caProgressBar(label,pct){return `<div class="ca-barline"><b>${label}</b><div class="ca-track"><i style="width:${pct}%"></i></div><strong>${pct}%</strong></div>`;}
+function caStatusButton(key){const n=caStatus(key), labels=['Not started','In progress','Completed'];const needsChoice=key==='spom:C'||key==='spom:D';const locked=needsChoice&&!CA.electives[key.slice(-1)];return `<button class="ca-status" ${locked?'disabled title="Choose an elective first"':'data-act="caCycle"'} data-key="${key}" data-status="${n}">${locked?'Choose elective':labels[n]}</button>`;}
+function caPaperCard(id){
+  const [name,short,group,chapters]=CA_SYLLABUS[id], keys=caPaperKeys(id), c=caCount(keys);
+  return `<details class="ca-paper" data-ca-paper="${id}"><summary><div class="ca-mini" style="--p:${c.pct}"><span>${c.pct}%</span></div><div class="ca-paper-head"><b>${short} · ${name}</b><small>${c.done} / ${c.total} chapters complete · ${group}</small></div></summary><div class="ca-chapters">${chapters.map((ch,i)=>`<div class="ca-chapter"><span class="ca-chapter-name">${i+1}. ${ch}</span>${caStatusButton(id+':'+i)}</div>`).join('')}</div></details>`;
+}
+function caElectiveOptions(type,arr){
+ const selected=CA.electives[type]||'';
+ return `<label class="ca-note" for="ca-elective-${type}">Choose your Set ${type} elective</label><select class="ca-select" id="ca-elective-${type}" data-change="caElective" data-set="${type}"><option value="">Select an elective</option>${arr.map(x=>`<option value="${x}" ${selected===x?'selected':''}>${x}</option>`).join('')}</select>`;
+}
+function caDashboard(){
+ const paperKeys=caAllPaperKeys(), papers=caCount(paperKeys), g1=caCount(['fr','afm','audit'].flatMap(caPaperKeys)), g2=caCount(['dt','idt','ibs'].flatMap(caPaperKeys));
+ const spom=caCount(caSetKeys), activitiesTotal=30, activitiesDone=(+CA.activities.itt||0)+(+CA.activities.gmcs||0), activitiesPct=Math.round(activitiesDone/activitiesTotal*100);
+ const allDone=papers.done+spom.done+activitiesDone, allTotal=papers.total+4+activitiesTotal, allPct=Math.round(allDone/allTotal*100);
+ const inProgress=papers.progress, remaining=papers.remaining;
+ const subjectCards=Object.keys(CA_SYLLABUS).map(id=>{const [name,short]=CA_SYLLABUS[id],c=caCount(caPaperKeys(id));return `<div class="ca-subject">${caRing(c.pct)}<b>${short}</b><small>${c.done}/${c.total} chapters</small></div>`;}).join('');
+ return `<section class="card span2"><div class="ca-section-title"><h2>✨ CA Final 2027 · Preparation at a glance</h2><span class="pill">Command centre</span></div><p class="ca-intro">Your progress updates automatically as you track chapters, SPOM sets and training days.</p><div class="ca-overview"><div class="ca-mainring" style="--p:${allPct}"><div class="ca-ringinner"><strong>${allPct}%</strong><span class="muted">overall complete</span></div></div><div class="ca-statgrid"><div class="ca-stat"><b>${papers.done} / ${papers.total}</b><span>Chapters completed</span></div><div class="ca-stat"><b>${remaining}</b><span>Chapters remaining</span></div><div class="ca-stat"><b>${inProgress}</b><span>Chapters in progress</span></div><div class="ca-stat"><b>${allDone} / ${allTotal}</b><span>All tracker units complete</span></div></div></div><div class="hr"></div><div class="ca-bars">${caProgressBar('Group 1',g1.pct)}${caProgressBar('Group 2',g2.pct)}${caProgressBar('SPOM',spom.pct)}${caProgressBar('Activities',activitiesPct)}</div></section>
+ <section class="card span2"><div class="ca-section-title"><h2>Subject-wise progress</h2><span class="muted">6 papers</span></div><div class="ca-rings">${subjectCards}</div></section>
+ <section class="card span2"><div class="ca-section-title"><h2>Chapter completion</h2></div><div class="ca-bars">${caProgressBar('Completed',papers.pct)}${caProgressBar('In progress',papers.total?Math.round(inProgress/papers.total*100):0)}${caProgressBar('Not started',papers.total?Math.round((papers.total-papers.done-inProgress)/papers.total*100):0)}</div><div class="ca-legend"><span><i class="ca-dot"></i> Completed</span><span><i class="ca-dot mid"></i> In progress</span><span><i class="ca-dot low"></i> Not started</span></div></section>`;
+}
+function caSpom(){
+ const labels={A:'Corporate and Economic Laws',B:'Strategic Cost and Performance Management',C:CA.electives.C||'Choose Set C elective',D:CA.electives.D||'Choose Set D elective'};
+ const desc={A:'Set A · Core module',B:'Set B · Core module',C:'Set C · One elective subject',D:'Set D · One multidisciplinary subject'};
+ return `<section class="card span2"><div class="ca-section-title"><h2>SPOM · Self-paced Online Modules</h2><span class="pill">${caCount(caSetKeys).done} / 4 complete</span></div><p class="ca-intro">Select your electives first, then tap each status to cycle through Not started → In progress → Completed.</p><div class="ca-modules">${['A','B','C','D'].map(k=>`<div class="ca-module"><b>Set ${k}</b><p>${desc[k]}<br>${labels[k]}</p>${caStatusButton('spom:'+k)}${k==='C'?caElectiveOptions('C',CA_SETC):k==='D'?caElectiveOptions('D',CA_SETD):''}</div>`).join('')}</div><p class="ca-note">Set C and Set D remain configurable. Changing an elective resets that set's completion status so the new choice can be tracked accurately.</p></section>`;
+}
+function caActivities(){
+ const item=(key,title)=>`<div class="ca-activity"><div class="grow"><b>${title}</b><div class="ca-track" style="margin-top:7px"><i style="width:${Math.min(100,(+CA.activities[key]||0)/15*100)}%"></i></div><small class="ca-note">${CA.activities[key]||0} of 15 days completed</small></div><div class="ca-stepper"><button data-act="caDay" data-key="${key}" data-d="-1" aria-label="Decrease ${title} days">−</button><strong>${CA.activities[key]||0}/15</strong><button data-act="caDay" data-key="${key}" data-d="1" aria-label="Add ${title} day">+</button></div></div>`;
+ return `<section class="card span2"><div class="ca-section-title"><h2>Mandatory activities</h2><span class="pill">${(+CA.activities.itt||0)+(+CA.activities.gmcs||0)} / 30 days</span></div><p class="ca-intro">Track these separately from the six examination papers and SPOM modules.</p>${item('itt','Advanced ITT')}${item('gmcs','GMCS')}<p class="ca-note">Use + or − to record completed training days. Each activity is capped at 15 days.</p></section>`;
+}
+
 /* ===================== Pages ===================== */
 const PAGES = [['today','Today'],['timer','Timer'],['tracker','Tracker'],['bible','Bible'],['year','Year'],['gratitude','Gratitude'],['rewards','Rewards'],['vision','Vision'],['settings','Settings']];
 const pageHead = (eyebrow,title,right='') => `<header class="page"><div class="row between"><div class="eyebrow">${eyebrow}</div><div class="row">${practice()?`<span class="pill">Practice · ${nice(today())}</span>`:''}${right}</div></div><h1>${title}</h1></header>`;
@@ -946,20 +1060,14 @@ VIEW.today = () => {
 };
 
 VIEW.ca = () => {
-  const k = today();
-  let out = pageHead('Manifestation','Clearing CA Final') + `<button class="link" data-act="go" data-v="today">← Back to Today</button><div class="bento">`;
-  out += `<section class="card span2 gold center">${head('year','Exam day','',nice(prefs.exam))}${countdownInner()}</section>`;
-  if (!started()) out += notStarted(); else out += `<section class="card span2">${studyCard(k,true)}</section>`;
+  let out = pageHead('Manifestation','CA Final 2027 · Goal') + `<button class="link" data-act="go" data-v="today">← Back to Today</button><div class="bento ca-wrap">`;
+  out += `<section class="card span2 gold center">${head('year','Exam countdown','',nice(prefs.exam))}${countdownInner()}</section>`;
+  out += caDashboard();
+  out += `<section class="card span2"><div class="ca-section-title"><h2>Group 1 · Papers 1–3</h2><span class="muted">FR · AFM · Audit</span></div><div class="ca-wrap">${['fr','afm','audit'].map(caPaperCard).join('')}</div></section>`;
+  out += `<section class="card span2"><div class="ca-section-title"><h2>Group 2 · Papers 4–6</h2><span class="muted">DT · IDT · IBS</span></div><div class="ca-wrap">${['dt','idt','ibs'].map(caPaperCard).join('')}</div></section>`;
+  out += caSpom() + caActivities();
   const g = goal('study');
-  if (g){
-    const phases = [['Jan–Mar',0,2,0],['Apr–Jun',3,5,1],['Jul–Nov',6,10,2]];
-    out += `<section class="card span2">${head('study','Study phases','','2027',GOAL_ANIM.study)}${phases.map(([name,a,b,i]) => {
-      let sec = 0, need = 0;
-      for (let d = ymd(YEAR,a,1); d <= ymd(YEAR,b,daysIn(YEAR,b)); d = addDays(d,1)){ sec += logged(d,'study'); need += targetOn(g,d)[i]*3600; }
-      return `<div style="padding:6px 0"><div class="row between"><b>${name} · ${targetOn(g,k)[i]}h a day</b><span class="muted">${Math.floor(sec/3600)}h of ${Math.round(need/3600)}h</span></div>${dashes(Math.floor(need?sec/need*8:0),8)}</div>`;
-    }).join('<div class="hr"></div>')}<div class="hr"></div><p class="muted">December: break, no study target.</p></section>`;
-  }
-  if (started()) out += `<section class="card span2">${head('timer','Time logged today',`<button class="round" data-act="addTime" data-id="study" data-k="${k}" aria-label="Add time">+</button>`)}${entriesBlock(k)}</section>`;
+  if (g) out += `<section class="card span2">${head('study','Study time','','2027',GOAL_ANIM.study)}${studyCard(today(),true)}</section>`;
   return out + '</div>';
 };
 
@@ -1542,6 +1650,12 @@ const val = id => { const e = document.getElementById(id); return e ? e.value : 
 const clamp = (n,a,b) => Math.min(b, Math.max(a, Number.isFinite(n) ? Math.round(n) : a));
 const ACT = {
   go: d => { closeSheet(); UI.page = d.v; refresh(); scrollTo(0,0); },
+  caCycle: d => {
+    const openPapers = [...document.querySelectorAll('.ca-paper[open]')].map(el => el.dataset.caPaper);
+    const key=d.key; CA.status[key]=(caStatus(key)+1)%3; caSave(); refresh();
+    openPapers.forEach(id => { const paper = [...document.querySelectorAll('.ca-paper')].find(el => el.dataset.caPaper === id); if (paper) paper.open = true; });
+  },
+  caDay: d => { CA.activities[d.key]=Math.max(0,Math.min(15,(+CA.activities[d.key]||0)+(+d.d))); caSave(); refresh(); },
   close: () => { if (sheetFn && sheetFn.back){ const b = sheetFn.back; openSheet(b); } else closeSheet(); },
   scrim: (d,el,ev) => { if (ev.target === el && !(sheetFn && sheetFn.locked)) ACT.close(); },
   no: () => { document.getElementById('confirmroot').innerHTML = ''; confirmFn = null; },
@@ -1658,20 +1772,29 @@ const ACT = {
   },
   resetTravel: () => { S.offset = 0; save(); UI.trMonth = null; refresh(); tick(); },
   export: () => {
-    const data = {app:'planner2027', version:1, exported:new Date().toISOString(), prefs, real:load(KEYS.real,null), practice:load(KEYS.practice,null), vision:visionSrc()};
+    const data = {app:'planner2027', version:1, exported:new Date().toISOString(), prefs, real:load(KEYS.real,null), practice:load(KEYS.practice,null), vision:visionSrc(), caFinal:CA};
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));
     a.download = `planner-2027-backup-${rawDay(Date.now())}.json`; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   },
   import: () => document.getElementById('jsonfile').click(),
   resetAll: () => ask('Erase everything: real data, practice data, name and collage?', 'Continue', () => ask('This cannot be undone. Erase now?', 'Erase', () => {
-    try { Object.values(KEYS).forEach(k => localStorage.removeItem(k)); } catch(e){}
+    try { Object.values(KEYS).forEach(k => localStorage.removeItem(k)); localStorage.removeItem(CA_KEY); } catch(e){}
     location.reload();
   }))
 };
 function travel(n){ S.offset += n; save(); UI.trMonth = null; refresh(); tick(); }
 function resetUI(){ UI.trMonth = null; UI.book = null; UI.doneOpen = false; UI.wheelFocus = null; }
 const CHANGE = {
+  caElective: el => {
+    const type=el.dataset.set, next=el.value;
+    if (!['C','D'].includes(type)) return;
+    if (CA.electives[type] !== next) {
+      CA.electives[type]=next;
+      delete CA.status['spom:'+type];
+      caSave(); refresh();
+    }
+  },
   timerGoal: el => { UI.timerGoal = el.value; const g = goal(el.value); if (g && minutesFor(g,today())) UI.minutes = Math.min(240, minutesFor(g,today())); refresh(); },
   minutes: el => { UI.minutes = clamp(+el.value,1,240); refresh(); },
   name: el => { const n = el.value.trim(); if (n){ prefs.name = n; savePrefs(); toast('Saved'); } },
@@ -1728,6 +1851,7 @@ document.getElementById('jsonfile').addEventListener('change', ev => {
         if (v === null){ try { localStorage.removeItem(k); } catch(e){} return true; }
         return store(k,v);
       }).every(Boolean);
+      if (d.caFinal && typeof d.caFinal === 'object') { CA = Object.assign(CA_DEFAULT(),d.caFinal); caSave(); }
       prefs = Object.assign(defaultPrefs(), d.prefs); resetUI(); loadData(); closeSheet(); refresh(); tick();
       toast(ok ? 'Backup restored' : 'Some data could not be saved');
     });
